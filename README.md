@@ -1,8 +1,8 @@
-# automasi
+# 🤖 automasi
 
-Kumpulan skrip untuk mengotomasi emulator Android MuMu Player 12 di Windows lewat ADB dan uiautomator2 (Python): baca layar, tap, ketik, screenshot, dan alur login akun Google.
+> Kumpulan skrip untuk mengotomasi emulator Android MuMu Player 12 di Windows lewat ADB dan uiautomator2 (Python): baca layar, tap, ketik, screenshot, dan alur login akun Google.
 
-## Fitur
+## ✨ Fitur
 
 - Membaca elemen layar (teks dan titik tap), dengan filter.
 - Tap berdasarkan koordinat atau teks, ketik teks, kirim keyevent (HOME/BACK/ENTER).
@@ -12,7 +12,7 @@ Kumpulan skrip untuk mengotomasi emulator Android MuMu Player 12 di Windows lewa
 - Membuka inspector visual (uiautodev).
 - Login akun Google dari berkas `akun.txt` (satu akun atau semua, berurutan).
 
-## File
+## 📁 File
 
 | File | Fungsi |
 |---|---|
@@ -21,7 +21,7 @@ Kumpulan skrip untuk mengotomasi emulator Android MuMu Player 12 di Windows lewa
 | `read-screen.ps1` | Pembaca layar PowerShell sebagai cadangan |
 | `CLAUDE.md` | Instruksi untuk agen AI yang mengoperasikan emulator |
 
-## Prasyarat
+## 📋 Prasyarat
 
 - Windows dengan MuMu Player 12 dan ADB (`adb` ada di PATH)
 - Python 3
@@ -31,7 +31,7 @@ Kumpulan skrip untuk mengotomasi emulator Android MuMu Player 12 di Windows lewa
 pip install uiautomator2 uiautodev
 ```
 
-## Cara pakai
+## 🚀 Cara pakai
 
 Perangkat default adalah `127.0.0.1:7555` (port ADB MuMu Player 12); ubah konstanta `DEVICE` di `u2_driver.py` dan `main.py` bila berbeda.
 
@@ -68,7 +68,7 @@ Pembaca layar PowerShell (tanpa Python):
 
 `main.py` punya antarmuka serupa (`read`, `tap`, `text`, `key`, `shot`, `accounts`, `fill-email`).
 
-## Konfigurasi
+## ⚙️ Konfigurasi
 
 Tidak ada variabel lingkungan. Pengaturan ada di kode (`DEVICE`) dan berkas `akun.txt`:
 
@@ -78,7 +78,7 @@ email;password
 
 Satu akun per baris, di folder yang sama dengan skrip. Berkas ini masuk `.gitignore`; jangan di-commit atau ditampilkan.
 
-## Catatan
+## 📝 Catatan
 
 - Untuk emulator milik sendiri dan akun milik sendiri. Beri jeda beberapa detik antar akun agar tidak terkena rate-limit Google.
 - `screen.png`, `screen_u2.png`, dan `akun.txt` tidak ikut repo.
